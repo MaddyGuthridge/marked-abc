@@ -36,6 +36,12 @@ updates:
         patterns:
           - "vitest"
           - "@vitest/coverage-v8"
+          - "@vitest/ui"
+      playwright:
+        applies-to: version-updates
+        patterns:
+          - "playwright"
+          - "@playwright/test"
     ignore:
       # No major @types/node updates, since they should follow the project's
       # target node version.
